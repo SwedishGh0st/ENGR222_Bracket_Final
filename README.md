@@ -59,8 +59,8 @@ Requirements;<br>
 [Data cleaning + calculations + rankning]
 explain the main computational steps, equations, validation/cleaning rules, libraries used, and how the analysis is organized.<br>
 ## How to Run
-&nbsp;1. This repository only really needs the following changed to fit the circumstances;<br>
-&nbsp;&nbsp;1a. The bracket_design.CSV needs to be updated to match the situation<br>
-&nbsp;&nbsp;1b. The bracket requirements if they need to be updated.<br>
-&nbsp;2. The python file Gavin_S.W._ENGR222_Final.py must be run, and the command prompts must be responded to.<br>
-&nbsp;3. The outputs are in the results file.<br>
+*1. This repository only really needs the following changed to fit the circumstances;<br>
+  *1a. The bracket_design.CSV needs to be updated to match the situation<br>
+  *1b. The bracket requirements if they need to be updated.<br>
+*2. The python file Gavin_S.W._ENGR222_Final.py must be run, and the command prompts must be responded to.<br>
+*3. The outputs are in the results file.<br>
