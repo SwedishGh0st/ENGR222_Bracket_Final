@@ -1,24 +1,24 @@
 # ENGR222_2026_Practice
 This is a repository for my Engr222 class final, and this should be read before running this code.
 ## Files  
-ENGR222_Bracket_Project/  
-|-- README.md #This is designed to explain what each thing provides toward this projects functionality  
-|-- Final_Helper_Functions.py #This is designed to hold all the functions that I use, and make the main file smaller  
-|-- final_file_utils.py #This is designed to help with loading CSV files and saveing CSV files through the file directory.  
-|-- Gavin_S.W._ENGR222_Final.py #This is designed to be the main file, and is the one that should be run to get the desired outcome.  
-|-- Resources/  
-| |-- bracket_designs.csv #This is designed to be the input file.  
-| \-- Bread_image.csv #This is designed to make putting an image of bread on the console easier.  
-|-- results/  
-| |-- analyzed_designs.csv #This is designed to be where the designs that were legitimate values are stored.  
-| |-- feasible_designs.csv #This is designed to hold the ones that pass the requirements and is stored from highest to lowest.  
-| \-- Summary.txt #This is designed to explain why the highest was so high, and to say what was the highest.  
-\-- figures/  
- |-- mass_vs_fos.png #This is designed to be an image file showing the correlation of Mass to Factor of safety.  
- \-- feasible_safety_per_kg.png #This is designed to an image of the top scorers, and the designs that were the best.  
+ENGR222_Bracket_Project<br>
+|-- README.md #This is designed to explain what each thing provides toward this projects functionality<br>
+|-- Final_Helper_Functions.py #This is designed to hold all the functions that I use, and make the main file smaller<br>
+|-- final_file_utils.py #This is designed to help with loading CSV files and saveing CSV files through the file directory.<br>
+|-- Gavin_S.W._ENGR222_Final.py #This is designed to be the main file, and is the one that should be run to get the desired outcome.<br>
+|-- Resources<br>
+| |-- bracket_designs.csv #This is designed to be the input file.<br>
+| \-- Bread_image.csv #This is designed to make putting an image of bread on the console easier.<br>
+|-- results<br>
+| |-- analyzed_designs.csv #This is designed to be where the designs that were legitimate values are stored.<br>
+| |-- feasible_designs.csv #This is designed to hold the ones that pass the requirements and is stored from highest to lowest.<br>
+| \-- Summary.txt #This is designed to explain why the highest was so high, and to say what was the highest.<br>
+\-- figures<br>
+ |-- mass_vs_fos.png #This is designed to be an image file showing the correlation of Mass to Factor of safety.<br>
+ \-- feasible_safety_per_kg.png #This is designed to an image of the top scorers, and the designs that were the best.<br>
  
 # Author:
-Gavin Wesley Streets Wood  
+Gavin Wesley Streets Wood.
 ##Bracket Design Analysis and Selection
 &nbsp;Stress MPa is Force_N / Area in mm^2<br>
 &nbsp;FoS  is Stress MPa / Yield MPa  <br>
@@ -43,6 +43,7 @@ Inputs;<br>
 &nbsp;&nbsp;This is a string that can be anything really, but if You wish to skip this part of the program enter "None" to not deal with this.<br>
 &nbsp;Bread Amount<br>
 &nbsp;&nbsp;This is just an integer asking how many times You want the bread type printed on the console. If Bread type is typed as "None" this is irrelevant.<br>
+
 Outputs;<br>
 &nbsp;analyzed_designs.csv is a CSV of all the data actually measured.<br>
 &nbsp;feasible_designs.csv is the ranking of the feasible designs based on the requirements<br>
@@ -56,13 +57,10 @@ Requirements;<br>
 &nbsp;pandas<br>
 ## Methods
 [Data cleaning + calculations + rankning]
-explain the main computational steps, equations, validation/cleaning rules, libraries used, and how the
-analysis is organized.
+explain the main computational steps, equations, validation/cleaning rules, libraries used, and how the analysis is organized.<br>
 ## How to Run
-1. This repository only really needs the following changed to fit the circumstances;
-    1a. The bracket_design.CSV needs to be updated to match the situation
-    1b. The bracket requirements if they need to be updated.
-2. The python file Gavin_S.W._ENGR222_Final.py must be run, and the command prompts must be responded to.
-3. The outputs are in the results file.
-give step-by-step instructions so another person can download/clone the repository and run the
-analysis from start to finish.
+&nbsp;1. This repository only really needs the following changed to fit the circumstances;<br>
+&nbsp;&nbsp;1a. The bracket_design.CSV needs to be updated to match the situation<br>
+&nbsp;&nbsp;1b. The bracket requirements if they need to be updated.<br>
+&nbsp;2. The python file Gavin_S.W._ENGR222_Final.py must be run, and the command prompts must be responded to.<br>
+&nbsp;3. The outputs are in the results file.<br>
