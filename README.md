@@ -1,21 +1,21 @@
 # ENGR222_2026_Practice
 This is a repository for my Engr222 class final, and this should be read before running this code.
 ## Files  
-ENGR222_Bracket_Project/
-|-- README.md #This is designed to explain what each thing provides toward this projects functionality
-|-- Final_Helper_Functions.py #This is designed to hold all the functions that I use, and make the main file smaller
-|-- final_file_utils.py #This is designed to help with loading CSV files and saveing CSV files through the file directory.
-|-- Gavin_S.W._ENGR222_Final.py #This is designed to be the main file, and is the one that should be run to get the desired outcome.
-|-- Resources/
-| |-- bracket_designs.csv #This is designed to be the input file.
-| \-- Bread_image.csv #This is designed to make putting an image of bread on the console easier.
-|-- results/
-| |-- analyzed_designs.csv #This is designed to be where the designs that were legitimate values are stored.
-| |-- feasible_designs.csv #This is designed to hold the ones that pass the requirements and is stored from highest to lowest.
-| \-- Summary.txt #This is designed to explain why the highest was so high, and to say what was the highest.
-\-- figures/
- |-- mass_vs_fos.png #This is designed to be an image file showing the correlation of Mass to Factor of safety.
- \-- feasible_safety_per_kg.png #This is designed to an image of the top scorers, and the designs that were the best.
+ENGR222_Bracket_Project/  
+|-- README.md #This is designed to explain what each thing provides toward this projects functionality  
+|-- Final_Helper_Functions.py #This is designed to hold all the functions that I use, and make the main file smaller  
+|-- final_file_utils.py #This is designed to help with loading CSV files and saveing CSV files through the file directory.  
+|-- Gavin_S.W._ENGR222_Final.py #This is designed to be the main file, and is the one that should be run to get the desired outcome.  
+|-- Resources/  
+| |-- bracket_designs.csv #This is designed to be the input file.  
+| \-- Bread_image.csv #This is designed to make putting an image of bread on the console easier.  
+|-- results/  
+| |-- analyzed_designs.csv #This is designed to be where the designs that were legitimate values are stored.  
+| |-- feasible_designs.csv #This is designed to hold the ones that pass the requirements and is stored from highest to lowest.  
+| \-- Summary.txt #This is designed to explain why the highest was so high, and to say what was the highest.  
+\-- figures/  
+ |-- mass_vs_fos.png #This is designed to be an image file showing the correlation of Mass to Factor of safety.  
+ \-- feasible_safety_per_kg.png #This is designed to an image of the top scorers, and the designs that were the best.  
  
 # Author:
 Gavin Wesley Streets Wood
