@@ -19,42 +19,41 @@ ENGR222_Bracket_Project/
  
 # Author:
 Gavin Wesley Streets Wood  
-#Bracket Design Analysis and Selection
-Stress MPa is Force_N / Area in mm^2  
-FoS  is Stress MPa / Yield MPa  
-Ranking Metric is the Factor of Safety / Mass in kg  
-## Introductio
-You can read the program file name, but it is the Bracket project calculator. This program is not desgined to replace critical judgement of people, and still should be double checked on occasions.  
-This program was designed to intake a CSV containing the following infromation in order;  
-    Designs name peferably as a string, Material Composition also peferably a string, Area_mm2 of a bracket as a integer, The Mass in kg that design wieghs as a float,   
-    +Force applied in Newtons as an integer, +Yield point in MPa as an integer, +and lastly the Maximum Cost_USD as an integer with no special characters.  
+##Bracket Design Analysis and Selection
+&nbsp;Stress MPa is Force_N / Area in mm^2<br>
+&nbsp;FoS  is Stress MPa / Yield MPa  <br>
+&nbsp;Ranking Metric is the Factor of Safety / Mass in kg<br>
+## Introduction
+You can read the program file name, but it is the Bracket project calculator. This program is not desgined to replace critical judgement of people, and still should be double checked on occasions.<br>
+This program was designed to intake a CSV containing the following infromation in order;<br>
+&nbsp;Designs name peferably as a string, Material Composition also peferably a string, Area_mm2 of a bracket as a integer, The Mass in kg that design wieghs as a float,<br>
+&nbsp;Force applied in Newtons as an integer, +Yield point in MPa as an integer, +and lastly the Maximum Cost_USD as an integer with no special characters.<br>
 
 ## Project overview
-Inputs;
-    bracket_designs.csv
-        This is designed for aspecific style of inputs.
-    Minimum Factor Of Safety
-        This is a defining a bracket requirement, and it will default to the value 2.0 FoS.
-    Maximum Cost
-        This is a defining a bracket requirement, and it will default to the value 4.0 kg.
-    Maximum Mass
-        This is a defining a bracket requirement, and it will default to the value 4.0 kg. 
-    Bread Type
-        This is a string that can be anything really, but if You wish to skip this part of the program enter "None" to not deal with this.
-    Bread Amount
-        This is just an integer asking how many times You want the bread type printed on the console. If Bread type is typed as "None" this is irrelevant.
+Inputs;<br>
+&nbsp;bracket_designs.csv<br>
+&nbsp;&nbsp;This is designed for aspecific style of inputs.<br>
+&nbsp;Minimum Factor Of Safety<br>
+&nbsp;&nbsp;This is a defining a bracket requirement, and it will default to the value 2.0 FoS.<br>
+&nbsp;Maximum Cost<br>
+&nbsp;&nbsp;This is a defining a bracket requirement, and it will default to the value 4.0 kg.<br>
+&nbsp;Maximum Mass<br>
+&nbsp;&nbsp;This is a defining a bracket requirement, and it will default to the value 4.0 kg. <br>
+&nbsp;Bread Type<br>
+&nbsp;&nbsp;This is a string that can be anything really, but if You wish to skip this part of the program enter "None" to not deal with this.<br>
+&nbsp;Bread Amount<br>
+&nbsp;&nbsp;This is just an integer asking how many times You want the bread type printed on the console. If Bread type is typed as "None" this is irrelevant.<br>
+Outputs;<br>
+&nbsp;analyzed_designs.csv is a CSV of all the data actually measured.<br>
+&nbsp;feasible_designs.csv is the ranking of the feasible designs based on the requirements<br>
+&nbsp;summary.txt is a text file of what scored the best and why<br>
+&nbsp;mass_vs_foS.png a pltted graph the mass to the fos of each desgin<br>
+&nbsp;feasible_safety_per_kg.png an plotted graph of the best scorers ranked best to worst<br>
 
-Outputs;  
-    analyzed_designs.csv is a CSV of all the data actually measured.  
-    feasible_designs.csv is the ranking of the feasible designs based on the requirements  
-    summary.txt is a text file of what scored the best and why  
-    mass_vs_foS.png a pltted graph the mass to the fos of each desgin  
-    feasible_safety_per_kg.png an plotted graph of the best scorers ranked best to worst  
-
-Requirements;  
-    pathlib  
-    matplotlib  
-    pandas  
+Requirements;<br>
+&nbsp;pathlib<br>
+&nbsp;matplotlib<br>
+&nbsp;pandas<br>
 ## Methods
 [Data cleaning + calculations + rankning]
 explain the main computational steps, equations, validation/cleaning rules, libraries used, and how the
