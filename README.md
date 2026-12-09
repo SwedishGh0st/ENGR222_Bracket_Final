@@ -27,7 +27,7 @@ Ranking Metric is the Factor of Safety / Mass in kg
 You can read the program file name, but it is the Bracket project calculator. This program is not desgined to replace critical judgement of people, and still should be double checked on occasions.  
 This program was designed to intake a CSV containing the following infromation in order;  
     Designs name peferably as a string, Material Composition also peferably a string, Area_mm2 of a bracket as a integer, The Mass in kg that design wieghs as a float,   
-    Force applied in Newtons as an integer, Yield point in MPa as an integer, and lastly the Maximum Cost_USD as an integer with no special characters.  
+    +Force applied in Newtons as an integer, +Yield point in MPa as an integer, +and lastly the Maximum Cost_USD as an integer with no special characters.  
 
 ## Project overview
 Inputs;
