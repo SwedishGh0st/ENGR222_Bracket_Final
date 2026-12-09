@@ -18,15 +18,16 @@ ENGR222_Bracket_Project/
  \-- feasible_safety_per_kg.png #This is designed to an image of the top scorers, and the designs that were the best.  
  
 # Author:
-Gavin Wesley Streets Wood
+Gavin Wesley Streets Wood  
 #Bracket Design Analysis and Selection
-
-## Introduction
-You can read the program file name, but it is the Bracket project calculator.
-This program is not desgined to replace critical judgement of people, and still should be double checked on occasions.
-This program was designed to intake a CSV containing the following infromation in order;
-    Designs name peferably as a string, Material Composition also peferably a string, Area_mm2 of a bracket as a integer, The Mass in kg that design wieghs as a float, 
-    Force applied in Newtons as an integer, Yield point in MPa as an integer, and lastly the Maximum Cost_USD as an integer with no special characters.
+Stress MPa is Force_N / Area in mm^2  
+FoS  is Stress MPa / Yield MPa  
+Ranking Metric is the Factor of Safety / Mass in kg  
+## Introductio
+You can read the program file name, but it is the Bracket project calculator. This program is not desgined to replace critical judgement of people, and still should be double checked on occasions.  
+This program was designed to intake a CSV containing the following infromation in order;  
+    Designs name peferably as a string, Material Composition also peferably a string, Area_mm2 of a bracket as a integer, The Mass in kg that design wieghs as a float,   
+    Force applied in Newtons as an integer, Yield point in MPa as an integer, and lastly the Maximum Cost_USD as an integer with no special characters.  
 
 ## Project overview
 Inputs;
@@ -43,22 +44,17 @@ Inputs;
     Bread Amount
         This is just an integer asking how many times You want the bread type printed on the console. If Bread type is typed as "None" this is irrelevant.
 
-Outputs;
-    analyzed_designs.csv is a CSV of all the data actually measured.
-    feasible_designs.csv is the ranking of the feasible designs based on the requirements
-    summary.txt is a text file of what scored the best and why
-    mass_vs_foS.png a pltted graph the mass to the fos of each desgin
-    feasible_safety_per_kg.png an plotted graph of the best scorers ranked best to worst
+Outputs;  
+    analyzed_designs.csv is a CSV of all the data actually measured.  
+    feasible_designs.csv is the ranking of the feasible designs based on the requirements  
+    summary.txt is a text file of what scored the best and why  
+    mass_vs_foS.png a pltted graph the mass to the fos of each desgin  
+    feasible_safety_per_kg.png an plotted graph of the best scorers ranked best to worst  
 
-Requirements;
-    pathlib
-    matplotlib
-    pandas
-
-## Calculations used
-Stress MPa is Force_N / Area in mm^2
-FoS  is Stress MPa / Yield MPa
-Ranking Metric is the Factor of Safety / Mass in kg
+Requirements;  
+    pathlib  
+    matplotlib  
+    pandas  
 ## Methods
 [Data cleaning + calculations + rankning]
 explain the main computational steps, equations, validation/cleaning rules, libraries used, and how the
