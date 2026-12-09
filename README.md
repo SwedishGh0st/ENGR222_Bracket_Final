@@ -1,7 +1,6 @@
 # ENGR222_2026_Practice
 This is a repository for my Engr222 class final, and this should be read before running this code.
-## Files
-
+## Files  
 ENGR222_Bracket_Project/
 |-- README.md #This is designed to explain what each thing provides toward this projects functionality
 |-- Final_Helper_Functions.py #This is designed to hold all the functions that I use, and make the main file smaller
